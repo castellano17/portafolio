@@ -132,14 +132,13 @@ export const proyectosES = [
     img: "/img/Trucking.jpg",
     categoria: "Front-End",
   },
-   {
+  {
     id: 12,
     titulo: "Blackjack",
     descripcion:
       "Para prácticar JavaScript: array, funciones, uso de fórmulas.",
     tecnologias: "JavaScript, CSS, HTML",
-    enlaceGitHub:
-      "https://github.com/castellano17/Blackjack",
+    enlaceGitHub: "https://github.com/castellano17/Blackjack",
     enlaceNetlify: "https://blackjack-gray-omega.vercel.app/",
     img: "/img/Blackjack.png",
     categoria: "Front-End",
@@ -189,6 +188,17 @@ export const proyectosES = [
     enlaceNetlify: "https://github.com/castellano17/usersdb",
     img: "/img/apiCRUDUser.jpg",
     categoria: "Back-End",
+  },
+  {
+    id: 17,
+    destacado: true,
+    titulo: "GuitarLA",
+    descripcion: "Tienda virtual de guitarras construida con React y Vite.",
+    tecnologias: "React, Vite, JavaScript, CSS",
+    enlaceGitHub: "https://github.com/castellano17/guitar",
+    enlaceNetlify: "https://guitar-dusky-nu.vercel.app/",
+    img: "/img/guitar.png",
+    categoria: "Front-End",
   },
 ];
 
@@ -326,14 +336,12 @@ export const proyectosEn = [
     img: "/img/Trucking.jpg",
     categoria: "Front-End",
   },
-     {
+  {
     id: 12,
     titulo: "Blackjack",
-    descripcion:
-      "To practice JavaScript: array, functions, use of formulas.",
+    descripcion: "To practice JavaScript: array, functions, use of formulas.",
     tecnologias: "JavaScript, CSS, HTML",
-    enlaceGitHub:
-      "https://github.com/castellano17/Blackjack",
+    enlaceGitHub: "https://github.com/castellano17/Blackjack",
     enlaceNetlify: "https://blackjack-gray-omega.vercel.app/",
     img: "/img/Blackjack.png",
     categoria: "Front-End",
@@ -383,5 +391,16 @@ export const proyectosEn = [
     enlaceNetlify: "https://github.com/castellano17/usersdb",
     img: "/img/apiCRUDUser.jpg",
     categoria: "Back-End",
+  },
+  {
+    id: 17,
+    destacado: true,
+    titulo: "GuitarLA",
+    descripcion: "Virtual guitar store built with React and Vite.",
+    tecnologias: "React, Vite, JavaScript, CSS",
+    enlaceGitHub: "https://github.com/castellano17/guitar",
+    enlaceNetlify: "https://guitar-dusky-nu.vercel.app/",
+    img: "/img/guitar.png",
+    categoria: "Front-End",
   },
 ];
