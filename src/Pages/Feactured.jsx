@@ -72,7 +72,7 @@ const Feactured = ({ translations, frontEndTranslations }) => {
                 className="w-full h-full object-cover opacity-60 group-hover:scale-105 group-hover:opacity-80 transition-all duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
-              <div className="absolute top-4 left-4 text-[10px] font-mono px-2 py-0.5 bg-cyan-500/20 text-cyan-400 rounded border border-cyan-500/30 uppercase">
+              <div className="absolute top-4 left-4 text-[10px] font-mono px-2 py-1 bg-black/70 backdrop-blur-sm text-cyan-300 rounded border border-cyan-400/40 uppercase">
                 {proyecto.categoria}
               </div>
             </div>

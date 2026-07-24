@@ -34,7 +34,7 @@ const Navbar = ({
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 flex justify-center py-6 px-4">
-      <div className="glass glass-highlight px-6 py-3 rounded-full flex items-center gap-6 lg:gap-10 max-w-full">
+      <div className="nav-glass glass-highlight px-6 py-3 rounded-full flex items-center gap-6 lg:gap-10 max-w-full">
         <RouterLink to="/" className="flex items-center gap-2 shrink-0">
           <span className="font-heading font-bold text-xl tracking-tighter text-accent-text">ESMIR.ME</span>
         </RouterLink>
