@@ -29,7 +29,6 @@ export const proyectosES = [
 
   {
     id: 3,
-    destacado: true,
     titulo: "Aplicación del clima",
     descripcion:
       "Aplicación donde puedes ver el clima de tu localización y consultar el clima de otra ciudad",
@@ -200,6 +199,18 @@ export const proyectosES = [
     img: "/img/guitar.png",
     categoria: "Front-End",
   },
+  {
+    id: 18,
+    destacado: true,
+    titulo: "AmyluCrochet",
+    descripcion:
+      "Catálogo en línea de productos de crochet con filtros, ficha de detalle por producto (descripción, materiales, colores, precio) y pedidos vía WhatsApp o mensaje directo para clientes en Estados Unidos. Incluye panel administrativo con CRUD completo de productos.",
+    tecnologias: "TypeScript, React, MongoDB, Seguridad",
+    enlaceGitHub: "https://github.com/castellano17/amylucrochet",
+    enlaceNetlify: "https://amylucrochet.com/",
+    img: "/img/amylucrochet.png",
+    categoria: "Front-End",
+  },
 ];
 
 export const proyectosEn = [
@@ -233,7 +244,6 @@ export const proyectosEn = [
 
   {
     id: 3,
-    destacado: true,
     titulo: "Weather application",
     descripcion:
       "Application where you can view the weather of your location and check the weather of another city",
@@ -401,6 +411,18 @@ export const proyectosEn = [
     enlaceGitHub: "https://github.com/castellano17/guitar",
     enlaceNetlify: "https://guitar-dusky-nu.vercel.app/",
     img: "/img/guitar.png",
+    categoria: "Front-End",
+  },
+  {
+    id: 18,
+    destacado: true,
+    titulo: "AmyluCrochet",
+    descripcion:
+      "Online crochet product catalog with filters, a detail page per product (description, materials, colors, price), and ordering via WhatsApp or direct message for customers in the United States. Includes an admin panel with full product CRUD.",
+    tecnologias: "TypeScript, React, MongoDB, Security",
+    enlaceGitHub: "https://github.com/castellano17/amylucrochet",
+    enlaceNetlify: "https://amylucrochet.com/",
+    img: "/img/amylucrochet.png",
     categoria: "Front-End",
   },
 ];
