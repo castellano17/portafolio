@@ -1,5 +1,13 @@
 export const studiesEs = [
   {
+    id: 15,
+    destacado: true,
+    institution: "INATEC",
+    date: "2026",
+    description: "Técnico Especialista en Programación",
+    link: "https://drive.google.com/file/d/1haH4Lh5vKOiAFsHpC9mOUxrnlHhhV0dJ/view?usp=sharing",
+  },
+  {
     id: 1,
     destacado: true,
     institution: "ACADEMLO",
@@ -119,6 +127,14 @@ export const studiesEs = [
 ];
 
 export const studiesEN = [
+  {
+    id: 15,
+    destacado: true,
+    institution: "INATEC",
+    date: "2026",
+    description: "Programming Specialist Technician",
+    link: "https://drive.google.com/file/d/1haH4Lh5vKOiAFsHpC9mOUxrnlHhhV0dJ/view?usp=sharing",
+  },
   {
     id: 1,
     destacado: true,
