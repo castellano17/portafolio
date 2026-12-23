@@ -1,5 +1,5 @@
 import React, { memo, useMemo, useState } from "react";
-import { IconSchool, IconArrowUpRight, IconCalendar, IconChevronDown } from "@tabler/icons-react";
+import { IconArrowUpRight, IconCalendar, IconChevronDown } from "@tabler/icons-react";
 
 const Estudies = ({ translations, studiesTranslations }) => {
   const [showAll, setShowAll] = useState(false);
@@ -22,8 +22,13 @@ const Estudies = ({ translations, studiesTranslations }) => {
         className="glass glass-highlight rounded-3xl flex flex-col items-start group p-8 hover:border-cyan-500/30 transition-all"
       >
         <div className="flex justify-between items-start w-full mb-10">
-          <div className="w-14 h-14 glass rounded-2xl flex items-center justify-center text-cyan-400 group-hover:border-cyan-500/40 transition-colors">
-            <IconSchool size={28} />
+          <div className="w-14 h-14 shrink-0 bg-white rounded-2xl p-1.5 flex items-center justify-center ring-1 ring-white/10 group-hover:ring-cyan-500/40 transition-all">
+            <img
+              src={studie.img}
+              alt={studie.institution}
+              loading="lazy"
+              className="w-full h-full object-contain rounded-xl"
+            />
           </div>
           <div className="text-right">
             <div className="flex items-center gap-2 justify-end mb-1 text-cyan-500">

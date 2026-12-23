@@ -5,6 +5,7 @@ export const studiesEs = [
     institution: "INATEC",
     date: "2026",
     description: "Técnico Especialista en Programación",
+    img: "./img/inatec.png",
     link: "https://drive.google.com/file/d/1haH4Lh5vKOiAFsHpC9mOUxrnlHhhV0dJ/view?usp=sharing",
   },
   {
@@ -133,6 +134,7 @@ export const studiesEN = [
     institution: "INATEC",
     date: "2026",
     description: "Programming Specialist Technician",
+    img: "./img/inatec.png",
     link: "https://drive.google.com/file/d/1haH4Lh5vKOiAFsHpC9mOUxrnlHhhV0dJ/view?usp=sharing",
   },
   {
