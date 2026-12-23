@@ -45,6 +45,11 @@ export const es = {
       background: "Formación Académica",
       credentials: "Credenciales",
       loadMore: "Cargar más",
+      credentialModal: {
+        open: "Abrir diploma",
+        close: "Cerrar",
+        loading: "Cargando diploma",
+      },
     },
     button: "Descargar",
   },

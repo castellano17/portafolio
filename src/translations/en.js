@@ -44,6 +44,11 @@ export const en = {
       background: "Academic Background",
       credentials: "Credentials",
       loadMore: "Load More",
+      credentialModal: {
+        open: "Open diploma",
+        close: "Close",
+        loading: "Loading diploma",
+      },
     },
     button: "Download",
   },

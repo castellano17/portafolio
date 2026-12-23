@@ -1,8 +1,18 @@
-import React, { memo, useMemo, useState } from "react";
+import React, { memo, useCallback, useMemo, useState } from "react";
 import { IconArrowUpRight, IconCalendar, IconChevronDown } from "@tabler/icons-react";
+import CredentialModal from "../components/CredentialModal";
 
 const Estudies = ({ translations, studiesTranslations }) => {
   const [showAll, setShowAll] = useState(false);
+  const [selectedStudy, setSelectedStudy] = useState(null);
+
+  const openCredential = useCallback((event, study) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+    event.preventDefault();
+    setSelectedStudy(study);
+  }, []);
+
+  const closeCredential = useCallback(() => setSelectedStudy(null), []);
 
   const estudiosDestacados = useMemo(
     () => studiesTranslations.filter((studie) => studie.destacado),
@@ -47,6 +57,7 @@ const Estudies = ({ translations, studiesTranslations }) => {
           href={studie.link}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={(event) => openCredential(event, studie)}
           className="mt-auto flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-cyan-400 hover:gap-4 transition-all"
         >
           <span>{translations.aboutMe.studes.credentials}</span>
@@ -54,7 +65,7 @@ const Estudies = ({ translations, studiesTranslations }) => {
         </a>
       </div>
     ));
-  }, [estudiosVisibles, translations]);
+  }, [estudiosVisibles, translations, openCredential]);
 
   return (
     <section id="estudies" className="py-16 md:py-32">
@@ -87,6 +98,14 @@ const Estudies = ({ translations, studiesTranslations }) => {
             <IconChevronDown size={18} className="text-cyan-400 group-hover:translate-y-0.5 transition-transform" />
           </button>
         </div>
+      )}
+
+      {selectedStudy && (
+        <CredentialModal
+          study={selectedStudy}
+          labels={translations.aboutMe.studes.credentialModal}
+          onClose={closeCredential}
+        />
       )}
     </section>
   );

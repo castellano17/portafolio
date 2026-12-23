@@ -16,3 +16,13 @@ export function scrollToSection(target, options = {}) {
   const el = typeof target === "string" ? document.querySelector(target) : target;
   el?.scrollIntoView({ behavior: "smooth" });
 }
+
+export function lockScroll() {
+  lenisInstance?.stop();
+  document.documentElement.style.overflow = "hidden";
+}
+
+export function unlockScroll() {
+  document.documentElement.style.overflow = "";
+  lenisInstance?.start();
+}
