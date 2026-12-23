@@ -74,7 +74,7 @@ const CredentialModal = ({ study, labels, onClose }) => {
               </div>
             )}
             <iframe
-              src={toPreviewUrl(study.link)}
+              src={toPreviewUrl(study.previewLink ?? study.link)}
               title={study.description}
               allow="fullscreen"
               onLoad={() => setIsPreviewLoaded(true)}

@@ -15,7 +15,8 @@ export const studiesEs = [
     date: "2022-2023",
     description: "Desarrollador web  Full Stack",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/1yRhliL7NjOS-VGAh7u4Cbc_wMZ6RFu1B/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/40809561884902",
+    previewLink: "https://drive.google.com/file/d/1yRhliL7NjOS-VGAh7u4Cbc_wMZ6RFu1B/view?usp=sharing",
   },
   {
     id: 2,
@@ -24,7 +25,8 @@ export const studiesEs = [
     date: "2023",
     description: "Desarrollador Back-End con Node.js",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/16Ck6_xD38Bt8nU1O0kfFzuJRFLKzTUHV/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/65429460793044",
+    previewLink: "https://drive.google.com/file/d/16Ck6_xD38Bt8nU1O0kfFzuJRFLKzTUHV/view?usp=sharing",
   },
   {
     id: 3,
@@ -33,7 +35,8 @@ export const studiesEs = [
     date: "2023",
     description: "Desarrollo de aplicaciones web con React",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/1162Vmkim883it1ykufuKMm18fYk1s9op/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/08034945405880",
+    previewLink: "https://drive.google.com/file/d/1162Vmkim883it1ykufuKMm18fYk1s9op/view?usp=sharing",
   },
   {
     id: 4,
@@ -97,7 +100,8 @@ export const studiesEs = [
     date: "2022-2023",
     description: "Fundamentos de desarrollo web",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/13TlTGkqTqwRPYAdTiBDf6WbEX3_N2gPv/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/48003017235387",
+    previewLink: "https://drive.google.com/file/d/13TlTGkqTqwRPYAdTiBDf6WbEX3_N2gPv/view?usp=sharing",
   },
   {
     id: 12,
@@ -144,7 +148,8 @@ export const studiesEN = [
     date: "2022-2023",
     description: "Full Stack Web Development",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/1yRhliL7NjOS-VGAh7u4Cbc_wMZ6RFu1B/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/40809561884902",
+    previewLink: "https://drive.google.com/file/d/1yRhliL7NjOS-VGAh7u4Cbc_wMZ6RFu1B/view?usp=sharing",
   },
   {
     id: 2,
@@ -153,7 +158,8 @@ export const studiesEN = [
     date: "2023",
     description: "Back-End Development with Node.js",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/16Ck6_xD38Bt8nU1O0kfFzuJRFLKzTUHV/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/65429460793044",
+    previewLink: "https://drive.google.com/file/d/16Ck6_xD38Bt8nU1O0kfFzuJRFLKzTUHV/view?usp=sharing",
   },
   {
     id: 3,
@@ -162,7 +168,8 @@ export const studiesEN = [
     date: "2023",
     description: "Web application development with React",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/1162Vmkim883it1ykufuKMm18fYk1s9op/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/08034945405880",
+    previewLink: "https://drive.google.com/file/d/1162Vmkim883it1ykufuKMm18fYk1s9op/view?usp=sharing",
   },
   {
     id: 4,
@@ -226,7 +233,8 @@ export const studiesEN = [
     date: "2022-2023",
     description: "Fundamentals of web development",
     img: "./img/logo_academlo.png",
-    link: "https://drive.google.com/file/d/13TlTGkqTqwRPYAdTiBDf6WbEX3_N2gPv/view?usp=sharing",
+    link: "https://certificates.academlo.com/en/verify/48003017235387",
+    previewLink: "https://drive.google.com/file/d/13TlTGkqTqwRPYAdTiBDf6WbEX3_N2gPv/view?usp=sharing",
   },
 
   {
