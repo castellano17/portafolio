@@ -66,7 +66,7 @@ const CredentialModal = ({ study, labels, onClose }) => {
         </header>
 
         <div className="p-3 md:p-4">
-          <div className="relative h-[55vh] md:h-[62vh] rounded-2xl overflow-hidden bg-primary/5 ring-1 ring-primary/10">
+          <div className="relative w-full aspect-[4/3] max-h-[62vh] rounded-2xl overflow-hidden bg-primary/5 ring-1 ring-primary/10">
             {!isPreviewLoaded && (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-primary/40">
                 <IconLoader2 size={28} className="animate-spin text-cyan-400" />
