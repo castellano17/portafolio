@@ -68,7 +68,7 @@ const Estudies = ({ translations, studiesTranslations }) => {
   }, [estudiosVisibles, translations, openCredential]);
 
   return (
-    <section id="estudies" className="py-16 md:py-32">
+    <section id="estudies" className="py-10 md:py-14">
       <div className="grid md:grid-cols-12 gap-10 mb-16 items-end">
         <div className="md:col-span-7">
           <h2 className="font-heading text-sm uppercase tracking-[0.3em] text-cyan-500 mb-4">{translations.aboutMe.studes.background}</h2>

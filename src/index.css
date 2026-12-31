@@ -13,6 +13,13 @@
 
   --animate-fade-in: fade-in 0.25s ease-out;
   --animate-modal-in: modal-in 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-marquee: marquee 45s linear infinite;
+  --animate-marquee-reverse: marquee 45s linear infinite reverse;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
 
   @keyframes fade-in {
     from { opacity: 0; }
@@ -91,6 +98,10 @@
 
   .btn-glow {
     @apply px-8 py-4 bg-accent text-background font-bold uppercase tracking-widest rounded-xl transition-all hover:bg-cyan-400;
+  }
+
+  .marquee-fade {
+    mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
   }
 
   .marquee-text {

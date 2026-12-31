@@ -1,13 +1,13 @@
 import React from "react";
-import { skills } from "../util/Skills";
-import { IconArrowRight, IconBrandGithub, IconBrandLinkedin, IconDownload, IconId } from "@tabler/icons-react";
+import SkillsMarquee from "../components/SkillsMarquee";
+import { IconBrandGithub, IconBrandLinkedin, IconDownload, IconId } from "@tabler/icons-react";
 import { DIGITAL_CARD_URL, GITHUB_URL, LINKEDIN_URL, getCvUrl } from "../util/links";
 
 const About = ({ translations, language }) => {
   return (
-    <section id="about" className="py-16 md:py-32">
+    <section id="about" className="py-10 md:py-14">
       <div className="grid md:grid-cols-12 gap-16 items-start">
-        <div className="md:col-span-7">
+        <div className="min-w-0 md:col-span-7">
           <h2 className="font-heading text-sm uppercase tracking-[0.3em] text-cyan-500 mb-6">
             {translations.aboutMe.titleOne} {translations.aboutMe.titleTwo}
           </h2>
@@ -21,18 +21,8 @@ const About = ({ translations, language }) => {
           </div>
 
           <div className="mt-12 pt-10 border-t border-primary/5">
-            <h4 className="text-xs font-mono uppercase tracking-widest text-primary/40 mb-8">{translations.aboutMe.techMatrix}</h4>
-            <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-              {skills.map((skill) => (
-                <div
-                  key={skill.id}
-                  className="glass rounded-xl group hover:border-cyan-500/30 flex items-center justify-between px-4 py-3 transition-all"
-                >
-                  <span className="font-medium text-xs uppercase tracking-wide text-primary/70">{skill.name}</span>
-                  <IconArrowRight size={16} className="text-cyan-400 opacity-0 group-hover:opacity-100 transition-opacity" />
-                </div>
-              ))}
-            </div>
+            <h4 className="text-xs font-mono uppercase tracking-widest text-primary/40 mb-5">{translations.aboutMe.techMatrix}</h4>
+            <SkillsMarquee />
           </div>
 
           <div className="mt-12 flex flex-wrap gap-6">

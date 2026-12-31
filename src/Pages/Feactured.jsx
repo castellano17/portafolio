@@ -30,7 +30,7 @@ const Feactured = ({ translations, frontEndTranslations }) => {
   const hayMasProyectos = !showAll && proyectosVisibles.length < proyectosFiltrados.length;
 
   return (
-    <section id="projects" className="py-16 md:py-32">
+    <section id="projects" className="py-10 md:py-14">
       <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-16 gap-10">
         <div>
           <h2 className="font-heading text-sm uppercase tracking-[0.3em] text-cyan-500 mb-4">
