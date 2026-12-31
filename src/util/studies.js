@@ -135,7 +135,7 @@ export const studiesEs = [
     date: "2020",
     description: "Técnico Especialista en Docencia de Educación Técnica y Formación Profesional",
     img: "./img/inatec.png",
-    link: "https://drive.google.com/file/d/18U0B32BOzuuwll482Si4SRYkIEUAgvB1/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1sxRJ7Ic1ZTXXpI-XJFV0Tw0JgopiNYYx/view?usp=sharing",
   },
   {
     id: 17,
@@ -317,7 +317,7 @@ export const studiesEN = [
     date: "2020",
     description: "Specialist Technician in Technical Education and Vocational Training Teaching",
     img: "./img/inatec.png",
-    link: "https://drive.google.com/file/d/18U0B32BOzuuwll482Si4SRYkIEUAgvB1/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1sxRJ7Ic1ZTXXpI-XJFV0Tw0JgopiNYYx/view?usp=sharing",
   },
   {
     id: 17,
