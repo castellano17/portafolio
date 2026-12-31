@@ -3,7 +3,7 @@ import { useForm } from "react-hook-form";
 import { IconMail, IconBrandWhatsapp, IconSend, IconAlertTriangle, IconId, IconArrowUpRight } from "@tabler/icons-react";
 import { DIGITAL_CARD_URL, getWhatsappUrl } from "../util/links";
 
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/e3ed59455143d2ead7e46b3282428262";
+const FORM_NAME = "contact";
 const CONTACT_EMAIL = "esmir.noel@gmail.com";
 
 const Contact = ({ translations }) => {
@@ -21,13 +21,10 @@ const Contact = ({ translations }) => {
   const onSubmit = async (data) => {
     setStatus("sending");
     try {
-      const response = await fetch(FORM_ENDPOINT, {
+      const response = await fetch("/", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify(data),
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ "form-name": FORM_NAME, ...data }).toString(),
       });
       if (!response.ok) throw new Error("request failed");
       setStatus("success");
