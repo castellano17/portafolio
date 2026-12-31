@@ -47,4 +47,48 @@ export const skills = [
     id: 12,
     name: "Redux-forms",
   },
+  {
+    id: 13,
+    name: "TypeScript",
+  },
+  {
+    id: 14,
+    name: "Next.js",
+  },
+  {
+    id: 15,
+    name: "Bootstrap",
+  },
+  {
+    id: 16,
+    name: "Express",
+  },
+  {
+    id: 17,
+    name: "Sequelize",
+  },
+  {
+    id: 18,
+    name: "MongoDB",
+  },
+  {
+    id: 19,
+    name: "Git",
+  },
+  {
+    id: 20,
+    name: "GitLab",
+  },
+  {
+    id: 21,
+    name: "Figma",
+  },
+  {
+    id: 22,
+    name: "Power BI",
+  },
+  {
+    id: 23,
+    name: "Excel",
+  },
 ];

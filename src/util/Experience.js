@@ -1,7 +1,35 @@
 export const experienceEs = [
   {
+    id: 5,
+    titulo: "Desarrollador Frontend en ABEHA",
+    fecha: "May 2024 – Actualidad",
+    descripcion:
+      "Desarrollo sitios web y paneles administrativos adaptables a celular, tableta y computadora. Programo funcionalidades en React e Inertia.js para una plataforma con backend en Laravel, mejoro la velocidad de carga y corrijo errores en distintos navegadores y dispositivos, cuidando la accesibilidad.",
+    tecnologias:
+      "React, JavaScript, Inertia.js, Laravel, Tailwind CSS, Bootstrap, GitLab",
+  },
+  {
+    id: 6,
+    titulo: "Docente de tecnología en INATEC y URACCAN",
+    fecha: "2016 – 2026",
+    descripcion:
+      "He dado clases presenciales y virtuales a más de 240 participantes, entre estudiantes universitarios, docentes de INATEC y personal administrativo. Fui instructor virtual en INATEC, docente horario en la Universidad URACCAN e impartí cursos de Excel en la Cooperativa COSADES RL.",
+    tecnologias:
+      "Excel, Ofimática, Arquitectura de PC, Tecnología Educativa, Formación docente",
+  },
+  {
+    id: 7,
+    titulo: "Responsable de Soporte Técnico en INATEC",
+    fecha: "Jun 2017 – May 2024",
+    descripcion:
+      "Dirigí el equipo de Soporte Técnico del centro de Siuna y las subsedes de Rosita y Bonanza. Capacité y di soporte a usuarios en sistemas, redes, telecomunicaciones y equipos de cómputo.",
+    tecnologias:
+      "Soporte técnico, Redes, Telecomunicaciones, Capacitación, Liderazgo de equipo",
+  },
+  {
     id: 1,
     titulo: "Simulación Laboral",
+    fecha: "Abr 2023 – May 2023",
     descripcion:
       "Participé en un entorno laboral simulado, colaborando con dos equipos multidisciplinarios en América Latina, donde contribuí a la construcción de dos soluciones tecnológicas.",
     tecnologias:
@@ -15,6 +43,7 @@ export const experienceEs = [
   {
     id: 2,
     titulo: "Pasantías de desarrollador web frontend",
+    fecha: "Jul 2023 – Sep 2023",
     descripcion:
       "He completado con éxito la pasantía de Desarrollo Frontend en ACADEMLO y he sido reconocido por mi rendimiento excepcional",
     tecnologias:
@@ -49,8 +78,36 @@ export const experienceEs = [
 
 export const experienceEn = [
   {
+    id: 5,
+    titulo: "Frontend Developer at ABEHA",
+    fecha: "May 2024 – Present",
+    descripcion:
+      "I develop websites and admin dashboards that adapt to mobile, tablet and desktop. I build React and Inertia.js features for a platform with a Laravel backend, improve loading speed and fix bugs across browsers and devices, with attention to accessibility.",
+    tecnologias:
+      "React, JavaScript, Inertia.js, Laravel, Tailwind CSS, Bootstrap, GitLab",
+  },
+  {
+    id: 6,
+    titulo: "Technology Teacher at INATEC and URACCAN",
+    fecha: "2016 – 2026",
+    descripcion:
+      "I have taught in-person and online classes to more than 240 participants, including university students, INATEC teachers and administrative staff. I was an online instructor at INATEC, a part-time lecturer at URACCAN University, and taught Excel courses at the COSADES RL cooperative.",
+    tecnologias:
+      "Excel, Office software, PC Architecture, Educational Technology, Teacher training",
+  },
+  {
+    id: 7,
+    titulo: "Technical Support Lead at INATEC",
+    fecha: "Jun 2017 – May 2024",
+    descripcion:
+      "I led the Technical Support team for the Siuna center and its Rosita and Bonanza branches. I trained and supported users in systems, networks, telecommunications and computer equipment.",
+    tecnologias:
+      "Technical support, Networks, Telecommunications, Training, Team leadership",
+  },
+  {
     id: 1,
     titulo: "Job Simulation",
+    fecha: "Apr 2023 – May 2023",
     descripcion:
       "I participated in a simulated work environment, collaborating with two multidisciplinary teams in Latin America, where I contributed to the construction of two technological solutions.",
     tecnologias:
@@ -64,6 +121,7 @@ export const experienceEn = [
   {
     id: 2,
     titulo: "Frontend Development Internship",
+    fecha: "Jul 2023 – Sep 2023",
     descripcion:
       "I have successfully completed the Frontend Development Internship at ACADEMLO and have been recognized for my exceptional performance.",
     tecnologias:

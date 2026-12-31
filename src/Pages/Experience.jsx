@@ -32,7 +32,10 @@ const Experience = ({ translations, experienceTranslations }) => {
           className={`relative flex flex-col md:items-center group ${reverse ? "md:flex-row-reverse" : "md:flex-row"}`}
         >
           <div className={`md:w-1/2 mb-6 md:mb-0 ${reverse ? "md:pl-16" : "md:pr-16 md:text-right"}`}>
-            <div className="text-xs font-mono uppercase tracking-widest text-cyan-500 mb-2">{translations.Experience.role}</div>
+            <div className="text-xs font-mono uppercase tracking-widest text-cyan-500 mb-2">
+              {translations.Experience.role}
+              {exp.fecha && ` · ${exp.fecha}`}
+            </div>
             <h4 className="font-heading text-2xl font-bold text-primary mb-4 normal-case">{exp.titulo}</h4>
             <p className={`text-primary/60 text-sm leading-relaxed max-w-md ${reverse ? "" : "md:ml-auto"}`}>
               {exp.descripcion}
@@ -48,14 +51,20 @@ const Experience = ({ translations, experienceTranslations }) => {
                   </span>
                 ))}
               </div>
-              <div className="flex gap-4 mt-4 justify-start md:justify-end">
-                <a href={exp.enlaceGitHub} target="_blank" rel="noreferrer" className="text-primary/40 hover:text-cyan-400 transition-colors">
-                  <IconArrowUpRight size={18} />
-                </a>
-                <a href={exp.enlaceWeb} target="_blank" rel="noreferrer" className="text-primary/40 hover:text-cyan-400 transition-colors">
-                  <IconExternalLink size={18} />
-                </a>
-              </div>
+              {(exp.enlaceGitHub || exp.enlaceWeb) && (
+                <div className="flex gap-4 mt-4 justify-start md:justify-end">
+                  {exp.enlaceGitHub && (
+                    <a href={exp.enlaceGitHub} target="_blank" rel="noreferrer" className="text-primary/40 hover:text-cyan-400 transition-colors">
+                      <IconArrowUpRight size={18} />
+                    </a>
+                  )}
+                  {exp.enlaceWeb && (
+                    <a href={exp.enlaceWeb} target="_blank" rel="noreferrer" className="text-primary/40 hover:text-cyan-400 transition-colors">
+                      <IconExternalLink size={18} />
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           </div>
         </div>
