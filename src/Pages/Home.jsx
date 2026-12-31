@@ -5,10 +5,10 @@ import Feactured from "./Feactured";
 import Estudies from "./Estudies";
 import Footer from "./Footer";
 import Experience from "./Experience";
-import { IconBrandGithub, IconBrandLinkedin, IconArrowDown, IconId } from "@tabler/icons-react";
+import { IconBrandGithub, IconBrandLinkedin, IconArrowDown, IconDownload, IconId } from "@tabler/icons-react";
 import gsap from "gsap";
 import { scrollToSection } from "../util/lenis";
-import { DIGITAL_CARD_URL, GITHUB_URL, LINKEDIN_URL } from "../util/links";
+import { DIGITAL_CARD_URL, GITHUB_URL, LINKEDIN_URL, getCvUrl } from "../util/links";
 
 const Home = ({
   translations,
@@ -83,14 +83,23 @@ const Home = ({
                 <p><span className="text-pink-500">const</span> architect = {"{"}</p>
                 <p className="pl-4">name: <span className="text-yellow-400">'Esmir Roque'</span>,</p>
                 <p className="pl-4">role: <span className="text-yellow-400">'Fullstack Web Developer'</span>,</p>
-                <p className="pl-4">backend: [<span className="text-cyan-400">'Node.js'</span>, <span className="text-cyan-400">'PostgreSQL'</span>, <span className="text-cyan-400">'Python'</span>],</p>
+                <p className="pl-4">backend: [<span className="text-cyan-400">'Node.js'</span>, <span className="text-cyan-400">'PostgreSQL'</span>, <span className="text-cyan-400">'Laravel'</span>],</p>
                 <p className="pl-4">frontend: [<span className="text-cyan-400">'React'</span>, <span className="text-cyan-400">'Next.js'</span>, <span className="text-cyan-400">'Tailwind'</span>]</p>
                 <p>{"};"}</p>
               </div>
             </div>
           </div>
 
-          <div className="flex gap-4 mt-6">
+          <div className="flex flex-wrap items-center justify-center gap-4 mt-6">
+            <a
+              href={getCvUrl(language)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto h-12 px-6 bg-cyan-500 text-black rounded-full font-heading font-medium text-sm tracking-wider uppercase hover:bg-cyan-400 transition-all flex items-center justify-center gap-3 group"
+            >
+              {translations.aboutMe.cv}
+              <IconDownload size={18} className="group-hover:translate-y-0.5 transition-transform" />
+            </a>
             <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="w-12 h-12 glass rounded-full flex items-center justify-center hover:bg-cyan-500 hover:text-black transition-all">
               <IconBrandGithub size={22} />
             </a>

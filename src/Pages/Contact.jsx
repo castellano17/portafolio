@@ -1,10 +1,9 @@
 import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import { IconMail, IconBrandWhatsapp, IconSend, IconAlertTriangle, IconId, IconArrowUpRight } from "@tabler/icons-react";
-import { DIGITAL_CARD_URL } from "../util/links";
+import { DIGITAL_CARD_URL, getWhatsappUrl } from "../util/links";
 
 const FORM_ENDPOINT = "https://formsubmit.co/ajax/e3ed59455143d2ead7e46b3282428262";
-const WHATSAPP_NUMBER = "50586498505";
 const CONTACT_EMAIL = "esmir.noel@gmail.com";
 
 const Contact = ({ translations }) => {
@@ -16,7 +15,7 @@ const Contact = ({ translations }) => {
     formState: { errors },
   } = useForm();
 
-  const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(translations.contact.whatsappMessage)}`;
+  const whatsappHref = getWhatsappUrl(translations.contact.whatsappMessage);
   const mailHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(translations.contact.emailSubject)}&body=${encodeURIComponent(translations.contact.emailBody)}`;
 
   const onSubmit = async (data) => {

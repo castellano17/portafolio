@@ -1,7 +1,7 @@
 import React from "react";
 import { skills } from "../util/Skills";
 import { IconArrowRight, IconBrandGithub, IconBrandLinkedin, IconDownload, IconId } from "@tabler/icons-react";
-import { DIGITAL_CARD_URL, GITHUB_URL, LINKEDIN_URL } from "../util/links";
+import { DIGITAL_CARD_URL, GITHUB_URL, LINKEDIN_URL, getCvUrl } from "../util/links";
 
 const About = ({ translations, language }) => {
   return (
@@ -37,7 +37,7 @@ const About = ({ translations, language }) => {
 
           <div className="mt-12 flex flex-wrap gap-6">
             <a
-              href={language === "es" ? "/EsmirRoque_es.pdf" : "/EsmirRoque_en.pdf"}
+              href={getCvUrl(language)}
               target="_blank"
               rel="noopener noreferrer"
               className="glass px-8 py-4 rounded-full font-heading font-medium text-sm tracking-wider uppercase hover:bg-primary/10 transition-all flex items-center gap-3 group"

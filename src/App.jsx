@@ -3,6 +3,7 @@ import "./App.css";
 import { Route, Routes } from "react-router-dom";
 import Navbar from "./components/Layout/Navbar";
 import ScrollTopButton from "./components/Layout/ScrollTopButton";
+import WhatsappButton from "./components/Layout/WhatsappButton";
 import About from "./Pages/About";
 import Home from "./Pages/Home";
 import Contact from "./Pages/Contact";
@@ -105,6 +106,7 @@ function App() {
         </Routes>
       </main>
       <ScrollTopButton />
+      <WhatsappButton translations={translations} />
     </div>
   );
 }

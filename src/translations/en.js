@@ -59,6 +59,7 @@ export const en = {
     heading: "LET'S TALK.",
     base: "Base",
     location: "Siuna, Nicaragua",
+    whatsappLabel: "Message me on WhatsApp",
     whatsappMessage: "Hi Esmir! I saw your portfolio and would like to talk about a project.",
     emailSubject: "Contact from your portfolio",
     emailBody: "Hi Esmir! I saw your portfolio and would like to talk about a project.",
