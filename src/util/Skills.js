@@ -91,4 +91,28 @@ export const skills = [
     id: 23,
     name: "Excel",
   },
+  {
+    id: 24,
+    name: "Laravel",
+  },
+  {
+    id: 25,
+    name: "Inertia.js",
+  },
+  {
+    id: 26,
+    name: "GSAP",
+  },
+  {
+    id: 27,
+    name: "Framer Motion",
+  },
+  {
+    id: 28,
+    name: "shadcn/ui",
+  },
+  {
+    id: 29,
+    name: "Pug",
+  },
 ];

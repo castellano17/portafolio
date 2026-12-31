@@ -4,9 +4,9 @@ export const experienceEs = [
     titulo: "Desarrollador Full-Stack en ABEHA",
     fecha: "May 2024 – Actualidad",
     descripcion:
-      "Desarrollo sitios web y paneles administrativos adaptables a celular, tableta y computadora. Programo funcionalidades de frontend y backend para una plataforma con React, Inertia.js y Laravel, mejoro la velocidad de carga y corrijo errores en distintos navegadores y dispositivos, cuidando la accesibilidad.",
+      "Desarrollo sitios web y paneles administrativos adaptables a celular, tableta y computadora. Programo funcionalidades de frontend y backend para una plataforma con React, Inertia.js y Laravel, desarrollo APIs, bases de datos y autenticación, despliego proyectos en servidores, mejoro la velocidad de carga y corrijo errores en distintos navegadores y dispositivos, cuidando la accesibilidad.",
     tecnologias:
-      "React, JavaScript, Inertia.js, Laravel, Tailwind CSS, Bootstrap, GitLab",
+      "React, Next.js, JavaScript, Inertia.js, Laravel, Node.js, Tailwind CSS, Bootstrap, shadcn/ui, GSAP, Framer Motion, Pug, GitLab",
   },
   {
     id: 6,
@@ -82,9 +82,9 @@ export const experienceEn = [
     titulo: "Full-Stack Developer at ABEHA",
     fecha: "May 2024 – Present",
     descripcion:
-      "I develop websites and admin dashboards that adapt to mobile, tablet and desktop. I build frontend and backend features for a platform using React, Inertia.js and Laravel, improve loading speed and fix bugs across browsers and devices, with attention to accessibility.",
+      "I develop websites and admin dashboards that adapt to mobile, tablet and desktop. I build frontend and backend features for a platform using React, Inertia.js and Laravel, develop APIs, databases and authentication, deploy projects to servers, improve loading speed and fix bugs across browsers and devices, with attention to accessibility.",
     tecnologias:
-      "React, JavaScript, Inertia.js, Laravel, Tailwind CSS, Bootstrap, GitLab",
+      "React, Next.js, JavaScript, Inertia.js, Laravel, Node.js, Tailwind CSS, Bootstrap, shadcn/ui, GSAP, Framer Motion, Pug, GitLab",
   },
   {
     id: 6,

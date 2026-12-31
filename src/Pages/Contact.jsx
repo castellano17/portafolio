@@ -5,7 +5,7 @@ import { DIGITAL_CARD_URL } from "../util/links";
 
 const FORM_ENDPOINT = "https://formsubmit.co/ajax/e3ed59455143d2ead7e46b3282428262";
 const WHATSAPP_NUMBER = "50586498505";
-const CONTACT_EMAIL = "castellano17@gmail.com";
+const CONTACT_EMAIL = "esmir.noel@gmail.com";
 
 const Contact = ({ translations }) => {
   const [status, setStatus] = useState("idle");
