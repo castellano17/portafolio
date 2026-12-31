@@ -1,10 +1,10 @@
 export const experienceEs = [
   {
     id: 5,
-    titulo: "Desarrollador Frontend en ABEHA",
+    titulo: "Desarrollador Full-Stack en ABEHA",
     fecha: "May 2024 – Actualidad",
     descripcion:
-      "Desarrollo sitios web y paneles administrativos adaptables a celular, tableta y computadora. Programo funcionalidades en React e Inertia.js para una plataforma con backend en Laravel, mejoro la velocidad de carga y corrijo errores en distintos navegadores y dispositivos, cuidando la accesibilidad.",
+      "Desarrollo sitios web y paneles administrativos adaptables a celular, tableta y computadora. Programo funcionalidades de frontend y backend para una plataforma con React, Inertia.js y Laravel, mejoro la velocidad de carga y corrijo errores en distintos navegadores y dispositivos, cuidando la accesibilidad.",
     tecnologias:
       "React, JavaScript, Inertia.js, Laravel, Tailwind CSS, Bootstrap, GitLab",
   },
@@ -79,10 +79,10 @@ export const experienceEs = [
 export const experienceEn = [
   {
     id: 5,
-    titulo: "Frontend Developer at ABEHA",
+    titulo: "Full-Stack Developer at ABEHA",
     fecha: "May 2024 – Present",
     descripcion:
-      "I develop websites and admin dashboards that adapt to mobile, tablet and desktop. I build React and Inertia.js features for a platform with a Laravel backend, improve loading speed and fix bugs across browsers and devices, with attention to accessibility.",
+      "I develop websites and admin dashboards that adapt to mobile, tablet and desktop. I build frontend and backend features for a platform using React, Inertia.js and Laravel, improve loading speed and fix bugs across browsers and devices, with attention to accessibility.",
     tecnologias:
       "React, JavaScript, Inertia.js, Laravel, Tailwind CSS, Bootstrap, GitLab",
   },
